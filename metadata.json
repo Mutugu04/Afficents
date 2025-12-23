@@ -1,0 +1,7 @@
+{
+  "name": "Afficents Event Centers",
+  "description": "Premium event booking and facility management platform for Afficents Kano, featuring the Sultan Road and Magajin Rumfa venues.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
